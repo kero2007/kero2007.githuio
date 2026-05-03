@@ -1,0 +1,51 @@
+/* Tablet & Small Desktop */
+@media (max-width: 1024px) {
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .profile-hero {
+        padding: 24px;
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .profile-stats {
+        margin-left: 0;
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* Mobile Devices */
+@media (max-width: 768px) {
+    :root {
+        --sidebar-w: 0px;
+    }
+
+    .sidebar {
+        display: none; /* يمكن إظهارها لاحقاً باستخدام قائمة هامبرغر */
+    }
+
+    .main {
+        margin-left: 0;
+        padding: 16px;
+    }
+
+    .nav-links, .search-bar {
+        display: none;
+    }
+
+    .navbar {
+        justify-content: space-between;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .security-actions {
+        width: 100%;
+        justify-content: flex-start;
+    }
+}

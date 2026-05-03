@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduVerse – Command Center</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Share+Tech+Mono&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">Eduverse</div>
+    <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">Courses</a>
+        <a href="#">Teachers</a>
+        <a href="#">Support</a>
+    </div>
+    <div class="nav-right">
+  <!-- زر الثيم Switch -->
+  <div class="theme-switch" id="themeToggle">
+    <div class="switch-ball">☀️</div>
+  </div>
+  
+  <!-- أيقونة البروفايل -->
+  <div class="profile-circle"></div>
+</div>
+    
+</nav>
+
+<!-- LAYOUT -->
+<div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <div class="sidebar-icon">⬡</div>
+            <div class="sidebar-brand-text">
+                <h4>COMMAND CENTER</h4>
+                <p>Knowledge in the Ether</p>
+            </div>
+        </div>
+        <nav class="sidebar-nav">
+            <a class="nav-item" href="#">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                Enrollments
+            </a>
+            <a class="nav-item" href="#">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6M9 13h6M9 17h4"/></svg>
+                Exams
+            </a>
+            <a class="nav-item" href="#">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                Practice
+            </a>
+            <a class="nav-item" href="#">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+                Analytics
+            </a>
+            <a class="nav-item active" href="#">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+                User Management
+            </a>
+        </nav>
+        <div class="sidebar-footer">
+            <button class="btn-new-session">
+                <span>＋</span> New Session
+            </button>
+        </div>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main">
+
+        <!-- Profile Hero -->
+        <div class="profile-hero">
+            <div class="avatar-wrap">
+                <div class="avatar">
+                    <svg viewBox="0 0 90 90" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;background:#1a2e22">
+                        <circle cx="45" cy="32" r="18" fill="#2a4a35"/>
+                        <ellipse cx="45" cy="80" rx="28" ry="20" fill="#2a4a35"/>
+                        <circle cx="45" cy="32" r="14" fill="#3a6a4a"/>
+                    </svg>
+                </div>
+                <div class="avatar-edit">✎</div>
+            </div>
+            <div class="profile-info">
+                <h1>Alex Rivers</h1>
+                <div class="profile-badge">
+                    <span class="badge-dot"></span>
+                    CYBER-SECURITY ARCHITECT
+                </div>
+            </div>
+            <div class="profile-stats">
+                <div class="stat-chip">
+                    <label>LEVEL</label>
+                    <div class="val">42</div>
+                </div>
+                <div class="stat-chip xp">
+                    <label>XP</label>
+                    <div class="val">12,450</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Content Grid -->
+        <div class="content-grid">
+            <!-- Account Details -->
+            <div class="card">
+                <div class="card-header">
+                    <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4m0 4h.01"/></svg>
+                    <h2>Account Details</h2>
+                    <p>Synchronize your persona with the network</p>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Display Name</label>
+                        <input class="form-control" type="text" value="Alex Rivers">
+                    </div>
+                    <div class="form-group">
+                        <label>Public Handle</label>
+                        <input class="form-control" type="text" value="@arivers.ether">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Primary Endpoint (Email)</label>
+                    <input class="form-control" type="email" value="alex.rivers@eduverse.io">
+                </div>
+                <div class="form-group">
+                    <label>Neural Bio</label>
+                    <textarea class="form-control">Architecting decentralized learning pathways. Specialist in Quantum Cryptography and Ether-net protocols.</textarea>
+                </div>
+                <div class="form-actions">
+                    <button class="btn-ghost">Discard Changes</button>
+                    <button class="btn-primary">Update Node</button>
+                </div>
+            </div>
+
+            <!-- Data Repository -->
+            <div class="repo-card">
+                <div class="repo-header">
+                    <div>
+                        <h2>Data Repository</h2>
+                        <p>Assets &amp; Digital Ledger</p>
+                    </div>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--text-muted)"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+                </div>
+                <div class="repo-list">
+                    <div class="repo-item">
+                        <div class="repo-thumb">📄</div>
+                        <div class="repo-meta">
+                            <h4>The Ether Protocol</h4>
+                            <p>Full Course Guide • PDF</p>
+                            <div class="repo-tags">
+                                <span class="tag tag-size">24.5 MB</span>
+                                <span class="tag tag-purchased">Purchased</span>
+                            </div>
+                        </div>
+                        <div class="repo-action">⬇</div>
+                    </div>
+                    <div class="repo-item">
+                        <div class="repo-thumb">🗜️</div>
+                        <div class="repo-meta">
+                            <h4>Quantum Core Assets</h4>
+                            <p>Lab Files • .ZIP</p>
+                            <div class="repo-tags">
+                                <span class="tag tag-size">156.2 MB</span>
+                                <span class="tag tag-active">Active</span>
+                            </div>
+                        </div>
+                        <div class="repo-action">⬇</div>
+                    </div>
+                    <div class="repo-item">
+                        <div class="repo-thumb">📁</div>
+                        <div class="repo-meta">
+                            <h4>Deep Space Analytics</h4>
+                            <p>Reference Pack • .DOCX</p>
+                            <div class="repo-tags">
+                                <span class="tag tag-size">4.1 MB</span>
+                                <span class="tag tag-legacy">Legacy</span>
+                            </div>
+                        </div>
+                        <div class="repo-action">📄</div>
+                    </div>
+                </div>
+
+                <!-- Storage Bar -->
+                <div class="storage-section">
+                    <div class="storage-label">
+                        <span>VAPOR STORAGE</span>
+                        <span class="pct">82% FULL</span>
+                    </div>
+                    <div class="storage-bar"><div class="storage-fill"></div></div>
+                    <div class="storage-note">Your knowledge takes up 4.2 GB of 5.0 GB total.</div>
+                    <button class="btn-expand">EXPAND CAPACITY</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Security Pulse -->
+        <div class="security-card">
+            <div class="security-icon">🛡️</div>
+            <div class="security-info">
+                <h3>Security Pulse</h3>
+                <p>Last scan: 4 minutes ago</p>
+            </div>
+            <div class="security-actions">
+                <div class="sec-item">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+                    2FA Protocols
+                    <label class="toggle">
+                        <input type="checkbox" checked>
+                        <div class="toggle-track"></div>
+                        <div class="toggle-thumb"></div>
+                    </label>
+                </div>
+                <div class="sec-item">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
+                    SSH Keys
+                    <button class="btn-manage">MANAGE</button>
+                </div>
+            </div>
+        </div>
+    </main>
+</div>
+
+<!-- JS Link -->
+<script src="script.js"></script>
+</body>
+</html>
